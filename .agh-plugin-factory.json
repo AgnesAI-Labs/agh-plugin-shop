@@ -1,0 +1,10 @@
+{
+  "managedBy": "agh-plugin-factory",
+  "packageName": "agh-plugin-shop",
+  "version": "0.9.6",
+  "canonicalId": "npm:dsh-plugin-shop@0.9.6",
+  "originRepo": "LivXue/dsh-plugin-shop",
+  "sourceDigest": "sha256:0a646769c90ac5b663b18b239f58b083ffcbdb625b8bbc17ac566559e44d59f7",
+  "candidateDigest": "sha256:c58a1bf00500642e8c64fc245bbe76a1aaa13c2269646177ddfbe66025948cf5",
+  "updatedAt": "2026-12-19T14:50:54.106Z"
+}
